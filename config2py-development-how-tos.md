@@ -2,6 +2,7 @@
 
 # How to make `yaml` package easy to use
 
+**
 When using the python builtin yaml package, doing a `yaml.safe_load(stream)`, I ran into this error:
 
 ```
@@ -9,6 +10,7 @@ ScannerError: mapping values are not allowed here
 ```
 
 How can I load my stream, skipping any items that might not be safe?
+**
 
 When you encounter the ScannerError: mapping values are not allowed here error when using the `yaml.safe_load()` function in Python, it typically indicates that the YAML data being loaded contains syntax errors. In particular, the error message suggests that the problem is with a mapping (i.e., a key-value pair) in the YAML data.
 
