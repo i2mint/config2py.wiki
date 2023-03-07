@@ -5,9 +5,9 @@
 
 **When using the python builtin yaml package, doing a `yaml.safe_load(stream)`, I ran into this error:**
 
-**```**
-**ScannerError: mapping values are not allowed here**
-**```**
+```
+ScannerError: mapping values are not allowed here
+```
 
 **How can I load my stream, skipping any items that might not be safe?**
 
