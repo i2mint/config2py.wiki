@@ -20,7 +20,6 @@ Here's an example of how to use `yaml.load_all()` to load a YAML stream and skip
 
 
 ```python
-Copy code
 import yaml
 
 def load_yaml_stream(stream):
